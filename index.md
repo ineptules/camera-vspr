@@ -4,7 +4,7 @@ title: VSPR — Privacy Policy
 
 # VSPR — Privacy Policy
 
-**Effective date:** 14 October 2026
+**Effective date:** 19 December 2026
 **App:** VSPR (Camera VSPR), package `dev.baske.processzero`
 **Developer:** Bas Keetelaar
 
@@ -15,17 +15,19 @@ VSPR is a camera app. This policy explains what the app accesses on your phone, 
 - VSPR **does not collect, upload or sell** any personal data.
 - VSPR has **no internet permission**. The app itself cannot send data anywhere.
 - There are **no accounts, ads, analytics or tracking** of any kind.
-- Your photos and settings stay **on your phone**.
+- Your photos, videos and settings stay **on your phone**.
 - The only exception: if you open a photo's info panel (ⓘ) and the photo contains a location, Android's built-in geocoding service is asked for the **city and country**. See [Location](#location) below.
 
 ## Camera
 
-VSPR uses the camera to take photos. It only uses the camera while the app is open and on screen.
+VSPR uses the camera to take photos and record video. It only uses the camera while the app is open and on screen.
 
 Photos are saved to your phone's shared photo storage, in the **Pictures/VSPR** folder:
 
 - a JPEG for each selected look;
-- optionally a RAW (.DNG) file, if *Save DNG* is turned on in the app's settings.
+- a RAW (.DNG) file, if *Save DNG* is set to *Always* in the app's settings.
+
+If *Save DNG* is set to *Last 25*, *50* or *100*, VSPR keeps the RAW files of your most recent photos in its own private storage instead, so you can edit them later. *Last 25* is the standard setting. These files contain the same information as the photo, including the location if one was saved.
 
 Each photo contains standard photo information (EXIF). That includes the camera settings used, for example:
 
@@ -34,6 +36,18 @@ Each photo contains standard photo information (EXIF). That includes the camera 
 - the look and the app version.
 
 These files are stored on your device only. VSPR does not upload them.
+
+## Video and microphone
+
+In VIDEO mode, VSPR records video with sound. Android asks for **microphone** permission when you first open VIDEO mode. You can refuse; videos are then recorded without sound.
+
+- The microphone is only used while you are recording a video.
+- Videos are saved on your phone, in the **Movies/VSPR** folder.
+- VSPR does not save your location in videos.
+
+With each video, VSPR also saves small technical files in its own app folder. They contain the camera settings used, your phone's model and software version, its temperature, free storage and performance, which microphone was used, and readings from the motion sensors (gyroscope and accelerometer) during the recording. They contain no picture, sound or location. They are used to check and improve video quality, stay on your phone, and are removed when you uninstall the app.
+
+VSPR does not upload your videos or these files.
 
 ## Location
 
@@ -67,6 +81,7 @@ Your preferences are stored privately on your device:
 
 - your selected and pinned looks;
 - Save DNG and Save location;
+- your video settings;
 - the grid, focus-peaking colour and latitude settings.
 
 They are removed when you uninstall the app.
